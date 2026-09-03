@@ -202,7 +202,13 @@ void* command_listener_thread(void* arg) {
     char buffer[MAX_COMMAND_LEN];
     
     // Create named pipe if it doesn't exist
-    mkfifo(PIPE_PATH, 0666);
+        if (mkfifo(PIPE_PATH, 0666) < 0 && errno != EEXIST) {
+        perror("mkfifo");
+        return NULL;
+    }
+    if (chmod(PIPE_PATH, 0666) < 0) {
+        perror("chmod fifo");
+    }
     
     printf("Listening for commands on %s\n", PIPE_PATH);
     

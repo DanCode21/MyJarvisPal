@@ -1,10 +1,22 @@
+# Python
 __pycache__/
 *.pyc
-*.wav
-__pycache__/
-*.pyc
-display_controller
-music_player_integrated
-*.wav
+
+# Build artifacts
 *.o
 *.out
+
+# Compiled binaries
+display_controller
+music_player
+music_player_display
+music_player_display_only
+music_player_integrated
+st7789_test
+
+# Media
+*.wav
+*.mp3
+
+# Local notes (passwords, etc.)
+NOTES.local.md

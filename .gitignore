@@ -1,13 +1,16 @@
 # Python
 __pycache__/
 *.pyc
+*.pyo
 
 # Build artifacts
 *.o
+*.so
 *.out
 
 # Compiled binaries
 display_controller
+display_main
 music_player
 music_player_display
 music_player_display_only
@@ -18,5 +21,13 @@ st7789_test
 *.wav
 *.mp3
 
-# Local notes (passwords, etc.)
+# Editor
+.vscode/
+*.swp
+*~
+
+# Local notes (credentials)
 NOTES.local.md
+
+# Secrets
+.env
